@@ -1,0 +1,27 @@
+[
+  {
+    "from": "boss@company.com",
+    "subject": "Need the Q3 numbers by EOD",
+    "body": "Hi, can you send me the updated Q3 revenue numbers before you leave today? The board meeting got moved up."
+  },
+  {
+    "from": "calendar@zoom.us",
+    "subject": "Invitation: Weekly sync 3pm Thu",
+    "body": "You have been invited to a recurring meeting: Weekly sync, Thursdays 3:00 PM - 3:30 PM."
+  },
+  {
+    "from": "newsletter@techdigest.com",
+    "subject": "5 AI tools you need to try this week",
+    "body": "This week in tech: new AI coding assistants, a roundup of productivity tools, and more."
+  },
+  {
+    "from": "promo@dealsnow.biz",
+    "subject": "You WON'T believe this deal!!!",
+    "body": "Click now to claim your FREE prize before it's gone!!!"
+  },
+  {
+    "from": "colleague@company.com",
+    "subject": "Quick question about the API docs",
+    "body": "Hey, do you know where the latest API docs are? Can't find them on the wiki."
+  }
+]
