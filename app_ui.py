@@ -473,7 +473,7 @@ def main():
         - 📝 Summarize meetings
         - 📄 Generate documents
         
-        *Powered by Claude AI*
+        *Junaid's Studio*
         """)
         
         st.divider()
