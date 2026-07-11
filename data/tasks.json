@@ -12,7 +12,7 @@
     "title": "2 multiply by 4",
     "priority": "medium",
     "due_date": "optional",
-    "done": false,
+    "done": true,
     "created_at": "2026-07-04T22:56:51"
   },
   {
@@ -20,7 +20,7 @@
     "title": "2 multiply by 4",
     "priority": "medium",
     "due_date": null,
-    "done": false,
+    "done": true,
     "created_at": "2026-07-04T22:58:25"
   },
   {
@@ -28,7 +28,7 @@
     "title": "https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_69cbc0786e97a56b91bd940c_1774977740512_completion_certificate.pdf",
     "priority": "medium",
     "due_date": "2026-07-04",
-    "done": false,
+    "done": true,
     "created_at": "2026-07-04T23:14:28"
   }
 ]
